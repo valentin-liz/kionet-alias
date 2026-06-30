@@ -1,0 +1,23 @@
+{
+  "colores": [
+    "ROJO",
+    "AZUL",
+    "VERDE",
+    "AMARILLO",
+    "VIOLETA"
+  ],
+  "animales": [
+    "GATO",
+    "PERRO",
+    "CONEJO",
+    "TIGRE",
+    "PANDA"
+  ],
+  "objetos": [
+    "COMETA",
+    "LAPIZ",
+    "PELOTA",
+    "BICICLETA",
+    "TREN"
+  ]
+}
